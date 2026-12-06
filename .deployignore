@@ -1,0 +1,30 @@
+# Paths rsync must never push to the web root.
+# NOTE: the deploy runs with --delete, so anything on the server that is
+# not in this repo and not listed here WILL be removed. Keep the target
+# directory dedicated to this site.
+
+.git
+.git*
+.github
+.claude
+.cline
+node_modules
+docs
+package.json
+package-lock.json
+tailwind.config.js
+README.md
+.deployignore
+
+# Tailwind entry file — only the compiled tailwind.css is served
+assets/css/tailwind.src.css
+
+# Master logo artwork; the SVGs are what the site actually loads
+assets/img/logo-source.png
+
+# Master member cutouts. assets/img/members/*.webp is what the site loads;
+# these are kept in the repo so the busts can be regenerated, not shipped.
+members
+
+# Build and dev tooling; the site itself is plain files.
+scripts

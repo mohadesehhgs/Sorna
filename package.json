@@ -1,0 +1,16 @@
+{
+  "name": "sorna-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static site for Sorna NGO. Tailwind is compiled once and committed; the site itself needs no build step to deploy.",
+  "scripts": {
+    "build": "npm run build:css && npm run stamp",
+    "build:css": "tailwindcss -i ./assets/css/tailwind.src.css -o ./assets/css/tailwind.css --minify",
+    "watch:css": "tailwindcss -i ./assets/css/tailwind.src.css -o ./assets/css/tailwind.css --watch",
+    "stamp": "node scripts/stamp.js",
+    "dev": "node scripts/dev-server.mjs"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}

@@ -1,0 +1,49 @@
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE/editor
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Node (if any future tooling is added)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Logs
+*.log
+
+# Temp
+tmp/
+temp/
+# Cline IDE skill files (not part of the website)
+.cline/
+
+# Generated: run `npm run build:css` after editing markup
+# (tailwind.css itself IS committed so deploys need no build step)
+assets/css/tailwind.src.css.map
+
+# Local editor/agent config. launch.json is the exception: it is project
+# configuration — which command starts the dev server and on which port —
+# not personal state, and the desktop app's Browser pane reads it from the
+# checkout. `.claude/*` rather than `.claude/`, because git does not
+# descend into an excluded directory and a negation inside one is ignored.
+.claude/*
+!.claude/launch.json
+
+# Traced-logo working files
+.inline-paths.json
+
+# Audit scratch
+.audit.js
